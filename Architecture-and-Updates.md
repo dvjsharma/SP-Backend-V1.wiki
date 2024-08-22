@@ -1,4 +1,4 @@
-# Weekly updates on the development and architecture decisions of the Survey and Polling System.
+## Weekly updates on the development and architecture decisions of the Survey and Polling System.
 
 # Week 1
 
